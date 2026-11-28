@@ -58,6 +58,9 @@
   <ItemGroup>
     <ClCompile Include="main.c" />
   </ItemGroup>
+<ItemGroup>
+    <ResourceCompile Include="JogoAllegro.rc" />
+  </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
     <Content Include="cristo.png">
